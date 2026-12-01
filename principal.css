@@ -839,4 +839,12 @@ body{
         }
 
 
+
+        /* Centrar únicamente la barra de categorías (.container_1) en laptop/escritorio */
+@media (min-width: 769px) {
+    .seccion_1 .container_1 {
+        justify-content: center;
+      
+    }
+}
         /*-----------------------*/
