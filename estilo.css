@@ -724,4 +724,42 @@
             }
         
         }
+        /* Centrado preciso de la barra de productos en laptop y escritorio */
+@media (min-width: 501px) {
+    .padreenlace {
+        justify-content: center;
+        align-items: center;
+        padding: 0 24px;
+        gap: 24px;
+    }
+
+    .contenedor {
+        width: auto;
+        max-width: 85%;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+}
+
+/* Ajuste fino para pantallas de laptop (1024px - 1440px) */
+@media (min-width: 1024px) and (max-width: 1440px) {
+    .padreenlace {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .contenedor {
+        max-width: 80%;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .contenedor a {
+        font-size: 0.92rem;
+        padding: 8px 6px;
+        white-space: nowrap;
+    }
+}
       
